@@ -3,3 +3,10 @@ __pycache__/
 messages.txt
 .venv/
 venv/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
